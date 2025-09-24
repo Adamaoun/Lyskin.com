@@ -1,0 +1,12 @@
+{
+  "companyName": "Lyskin",
+  "logo": "LYSKINArtboard 2.jpg",
+  "welcome": " Lyskin - مرحبا بكم في شركة ",
+  "links": [
+
+  { "name": " Instgram", "url": "https://www.instagram.com/lyskin.lab/following/" },
+  { "name": " Facebook", "url": "https://www.facebook.com/profile.php?id=61580785613398" },
+  { "name": " Tik Tok", "url": "https://www.tiktok.com/@lyskin.lab?_t=ZS-8zzlgk8hYbi&_r=1" },
+  { "name": " Product  ", "url": "https://lyskin.a.ayor.ai/lyskin/lyskin-hair?fbclid=PAZXh0bgNhZW0CMTEAAaffAeJAnQ9cOhPs61x3hnEwdXgsg1fCzlven0AMOOXG4pcr5d9P3KPtLyZt5g_aem_4PxRIHK7I1WGtgzlFDJV3Q" }
+  ]
+}
